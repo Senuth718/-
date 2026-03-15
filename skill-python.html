@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Python Study Groups · PeerStudy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background: #f8fafd; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+        
+        .navbar {
+            background: white;
+            padding: 16px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .nav-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            font-size: 26px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #3b3bff, #6366f1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nav-links {
+            display: flex;
+            gap: 36px;
+            align-items: center;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 500;
+        }
+        .btn-outline {
+            border: 1.5px solid #4f46e5;
+            padding: 8px 20px;
+            border-radius: 40px;
+            color: #4f46e5;
+            text-decoration: none;
+        }
+
+        .skill-header {
+            background: white;
+            padding: 60px 0;
+            margin-bottom: 40px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .skill-header h1 {
+            font-size: 56px;
+            color: #4f46e5;
+            margin-bottom: 20px;
+        }
+        .skill-header p {
+            font-size: 20px;
+            color: #475569;
+        }
+
+        .study-groups {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+            padding: 40px 0;
+        }
+        .group-card {
+            background: white;
+            border-radius: 24px;
+            padding: 30px;
+            border: 1px solid #e2e8f0;
+        }
+        .group-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        .group-meta {
+            display: flex;
+            gap: 20px;
+            color: #64748b;
+            margin: 20px 0;
+        }
+        .join-btn {
+            background: #4f46e5;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 40px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .nav-links-bottom {
+            text-align: center;
+            padding: 60px 0;
+        }
+        .nav-links-bottom a {
+            color: #4f46e5;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <span class="logo">PeerStudy</span>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="browse.html">Browse</a>
+                <a href="tutors.html">For tutors</a>
+                <a href="how-it-works.html">How it works</a>
+                <a href="signin.html" class="btn-outline">Sign in</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="skill-header">
+        <div class="container">
+            <h1><i class="fab fa-python"></i> Python</h1>
+            <p>12 active study groups · 48 learners · 5 tutors available</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="study-groups">
+            <div class="group-card">
+                <h3>Python for Beginners</h3>
+                <p>Perfect for those with zero coding experience</p>
+                <div class="group-meta">
+                    <span><i class="fas fa-users"></i> 4/6 spots</span>
+                    <span><i class="fas fa-clock"></i> Mon 7pm</span>
+                </div>
+                <a href="signin.html" class="join-btn">Join group</a>
+            </div>
+            <div class="group-card">
+                <h3>Data Structures & Algorithms</h3>
+                <p>Prepare for technical interviews</p>
+                <div class="group-meta">
+                    <span><i class="fas fa-users"></i> 3/5 spots</span>
+                    <span><i class="fas fa-clock"></i> Wed 6pm</span>
+                </div>
+                <a href="signin.html" class="join-btn">Join group</a>
+            </div>
+        </div>
+
+        <div class="nav-links-bottom">
+            <a href="browse.html">← All skills</a> •
+            <a href="tutors.html">Find Python tutors</a> •
+            <a href="study-rooms.html">All study rooms</a>
+        </div>
+    </div>
+</body>
+</html>

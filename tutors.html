@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Top Tutors · PeerStudy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background: #f8fafd; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+        
+        .navbar {
+            background: white;
+            padding: 16px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .nav-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            font-size: 26px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #3b3bff, #6366f1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nav-links {
+            display: flex;
+            gap: 36px;
+            align-items: center;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 500;
+        }
+        .btn-outline {
+            border: 1.5px solid #4f46e5;
+            padding: 8px 20px;
+            border-radius: 40px;
+            color: #4f46e5;
+            text-decoration: none;
+        }
+
+        .page-header {
+            padding: 60px 0 30px;
+            text-align: center;
+        }
+        .page-header h1 { font-size: 48px; }
+
+        .tutors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 40px 0 80px;
+        }
+        .tutor-card {
+            background: white;
+            border-radius: 24px;
+            padding: 30px;
+            text-align: center;
+            border: 1px solid #e2e8f0;
+        }
+        .tutor-avatar {
+            width: 100px;
+            height: 100px;
+            background: #e0e7ff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 40px;
+            color: #4f46e5;
+        }
+        .tutor-card h3 { font-size: 24px; }
+        .tutor-card p { color: #64748b; margin: 10px 0; }
+        .tutor-skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .skill-badge {
+            background: #eef2ff;
+            padding: 5px 15px;
+            border-radius: 30px;
+            font-size: 14px;
+            color: #4f46e5;
+        }
+
+        .nav-links-bottom {
+            text-align: center;
+            padding: 40px 0;
+        }
+        .nav-links-bottom a {
+            color: #4f46e5;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <span class="logo">PeerStudy</span>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="browse.html">Browse</a>
+                <a href="tutors.html">For tutors</a>
+                <a href="how-it-works.html">How it works</a>
+                <a href="signin.html" class="btn-outline">Sign in</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>🌟 Top Peer Tutors</h1>
+            <p>Learn from the best student teachers</p>
+        </div>
+
+        <div class="tutors-grid">
+            <div class="tutor-card">
+                <div class="tutor-avatar"><i class="fas fa-user-graduate"></i></div>
+                <h3>Sarah Kim</h3>
+                <p>Computer Science · Stanford</p>
+                <div class="tutor-skills">
+                    <span class="skill-badge">Python</span>
+                    <span class="skill-badge">JavaScript</span>
+                </div>
+                <p>⭐ 4.9 (128 sessions)</p>
+            </div>
+            <div class="tutor-card">
+                <div class="tutor-avatar"><i class="fas fa-user-tie"></i></div>
+                <h3>Michael Chen</h3>
+                <p>Mathematics · MIT</p>
+                <div class="tutor-skills">
+                    <span class="skill-badge">Calculus</span>
+                    <span class="skill-badge">Linear Algebra</span>
+                </div>
+                <p>⭐ 5.0 (94 sessions)</p>
+            </div>
+        </div>
+
+        <div class="nav-links-bottom">
+            <a href="index.html">🏠 Home</a> •
+            <a href="browse.html">📚 Browse</a> •
+            <a href="create-profile.html">✨ Become a tutor</a>
+        </div>
+    </div>
+</body>
+</html>

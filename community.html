@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Community · PeerStudy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background: #f8fafd; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+        
+        .navbar {
+            background: white;
+            padding: 16px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .nav-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            font-size: 26px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #3b3bff, #6366f1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nav-links {
+            display: flex;
+            gap: 36px;
+            align-items: center;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 500;
+        }
+        .btn-outline {
+            border: 1.5px solid #4f46e5;
+            padding: 8px 20px;
+            border-radius: 40px;
+            color: #4f46e5;
+            text-decoration: none;
+        }
+
+        .community-header {
+            padding: 60px 0;
+            text-align: center;
+        }
+        .community-header h1 { font-size: 48px; }
+
+        .posts {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+        .post {
+            background: white;
+            border-radius: 24px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border: 1px solid #e2e8f0;
+        }
+        .post-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        .post-author img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #e0e7ff;
+        }
+
+        .nav-links-bottom {
+            text-align: center;
+            padding: 40px 0;
+        }
+        .nav-links-bottom a {
+            color: #4f46e5;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <span class="logo">PeerStudy</span>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="browse.html">Browse</a>
+                <a href="tutors.html">For tutors</a>
+                <a href="how-it-works.html">How it works</a>
+                <a href="signin.html" class="btn-outline">Sign in</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="community-header">
+            <h1>💬 Community Feed</h1>
+            <p>Connect with learners worldwide</p>
+        </div>
+
+        <div class="posts">
+            <div class="post">
+                <div class="post-author">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50' viewBox='0 0 50 50'%3E%3Ccircle cx='25' cy='25' r='25' fill='%234f46e5'/%3E%3Ctext x='25' y='35' text-anchor='middle' fill='white' font-size='20'%3ES%3C/text%3E%3C/svg%3E">
+                    <div>
+                        <h4>Sarah Kim</h4>
+                        <p style="color: #64748b;">2 hours ago</p>
+                    </div>
+                </div>
+                <p>Just started a new Python study group! Who wants to join? 🐍</p>
+                <div style="margin-top: 20px;">
+                    <span>❤️ 24 likes</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-links-bottom">
+            <a href="index.html">← Home</a> •
+            <a href="study-rooms.html">Study rooms</a> •
+            <a href="help-center.html">Help center</a>
+        </div>
+    </div>
+</body>
+</html>

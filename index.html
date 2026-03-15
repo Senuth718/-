@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PeerStudy · Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background: #f8fafd;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 32px;
+        }
+
+        /* navigation */
+        .navbar {
+            background: white;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+            padding: 16px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #3b3bff, #6366f1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 36px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: #4f46e5;
+        }
+
+        .btn-outline {
+            border: 1.5px solid #4f46e5;
+            background: transparent;
+            padding: 8px 20px;
+            border-radius: 40px;
+            font-weight: 600;
+            color: #4f46e5;
+            transition: 0.2s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-outline:hover {
+            background: #eef2ff;
+        }
+
+        /* hero */
+        .hero {
+            padding: 80px 0 64px;
+            background: linear-gradient(145deg, #ffffff 0%, #f5f9ff 100%);
+        }
+
+        .hero-grid {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .hero-content {
+            flex: 1 1 400px;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            font-weight: 800;
+            line-height: 1.2;
+            background: linear-gradient(to right, #1e293b, #2d3a5e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 24px;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            color: #475569;
+            max-width: 550px;
+            margin-bottom: 32px;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            margin: 40px 0 20px;
+        }
+
+        .stat-item h3 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .stat-item p {
+            font-size: 14px;
+            text-transform: uppercase;
+            color: #64748b;
+        }
+
+        .btn-primary {
+            background: #4f46e5;
+            border: none;
+            color: white;
+            padding: 14px 38px;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 17px;
+            box-shadow: 0 12px 20px -8px rgba(79, 70, 229, 0.4);
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .hero-image {
+            flex: 1 1 350px;
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+            border-radius: 32px;
+            min-height: 320px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            font-weight: 600;
+            text-align: center;
+            box-shadow: 0 30px 40px -20px rgba(0,0,0,0.3);
+        }
+
+        .features {
+            padding: 90px 0 70px;
+            background: white;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 38px;
+            font-weight: 700;
+            margin-bottom: 18px;
+            color: #0b1120;
+        }
+
+        .section-sub {
+            text-align: center;
+            color: #475569;
+            max-width: 700px;
+            margin: 0 auto 60px;
+            font-size: 18px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 40px;
+        }
+
+        .feature-card {
+            background: #f9fafc;
+            padding: 38px 26px;
+            border-radius: 28px;
+            transition: all 0.2s;
+            border: 1px solid #edf2f7;
+            text-align: center;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .feature-card:hover {
+            background: white;
+            border-color: #4f46e5;
+            box-shadow: 0 20px 30px -15px rgba(79, 70, 229, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            background: #e0e7ff;
+            width: 70px;
+            height: 70px;
+            border-radius: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 26px;
+        }
+
+        .feature-icon i {
+            font-size: 32px;
+            color: #4f46e5;
+        }
+
+        .footer {
+            background: #0b1120;
+            color: #94a3b8;
+            padding: 60px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-col p {
+            margin: 20px 0 10px;
+        }
+
+        .footer-logo {
+            font-size: 26px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #a5b4fc, #c7d2fe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .footer-col h4 {
+            color: white;
+            margin-bottom: 24px;
+        }
+
+        .footer-col a {
+            display: block;
+            color: #94a3b8;
+            text-decoration: none;
+            margin-bottom: 14px;
+            transition: 0.2s;
+        }
+
+        .footer-col a:hover {
+            color: white;
+        }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid #1e2a3a;
+            padding-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <span class="logo">PeerStudy</span>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="browse.html">Browse</a>
+                <a href="tutors.html">For tutors</a>
+                <a href="how-it-works.html">How it works</a>
+                <a href="signin.html" class="btn-outline"><i class="fas fa-user-plus"></i>Sign in</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>Learn from peers, teach what you love.</h1>
+                <p>The first skill-sharing community made by students, for students.</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>200+</h3>
+                        <p>study groups</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>1.2k</h3>
+                        <p>active learners</p>
+                    </div>
+                </div>
+                <a href="create-profile.html" class="btn-primary"><i class="fas fa-chalkboard-teacher"></i> Start teaching · free</a>
+                <a href="browse.html" style="margin-left: 20px; color: #4b5563;">or join as learner →</a>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-users" style="font-size: 80px; margin-right: 20px;"></i>
+                <span>Study Together</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Explore our platform</h2>
+            <p class="section-sub">Click any card to navigate</p>
+            <div class="features-grid">
+                <a href="browse.html" class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-compass"></i></div>
+                    <h3>Browse Skills</h3>
+                    <p>Explore 32+ subjects taught by students</p>
+                </a>
+                <a href="tutors.html" class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-star"></i></div>
+                    <h3>Top Tutors</h3>
+                    <p>Meet our highest-rated peer teachers</p>
+                </a>
+                <a href="study-rooms.html" class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-video"></i></div>
+                    <h3>Study Rooms</h3>
+                    <p>Join live group sessions</p>
+                </a>
+                <a href="community.html" class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Community</h3>
+                    <p>Connect with learners worldwide</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <span class="footer-logo">PeerStudy</span>
+                    <p>Skill sharing, student to student.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Discover</h4>
+                    <a href="browse.html">All skills</a>
+                    <a href="tutors.html">Top tutors</a>
+                    <a href="study-rooms.html">Study rooms</a>
+                    <a href="community.html">Community</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <a href="help-center.html">Help center</a>
+                    <a href="safety.html">Safety</a>
+                    <a href="contact.html">Contact us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="terms.html">Terms</a>
+                    <a href="privacy.html">Privacy</a>
+                    <a href="guidelines.html">Guidelines</a>
+                </div>
+            </div>
+            <div class="copyright">
+                © 2026 PeerStudy · All pages connected like a spider web 🕸️
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
